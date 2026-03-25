@@ -1,0 +1,23 @@
+{
+  "name": "opencode-adaptive-knowledge",
+  "version": "1.0.0",
+  "description": "Adaptive Knowledge Base for OpenCode — self-learning system that captures errors, patterns, and preferences across sessions",
+  "type": "module",
+  "scripts": {
+    "test": "bun test",
+    "test:watch": "bun test --watch",
+    "install-akb": "powershell -NoProfile -File ./install.ps1"
+  },
+  "dependencies": {
+    "@opencode-ai/plugin": "1.3.2"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.8.0"
+  },
+  "trustedDependencies": [
+    "@ast-grep/cli",
+    "@code-yeongyu/comment-checker",
+    "oh-my-opencode"
+  ]
+}

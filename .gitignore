@@ -1,0 +1,6 @@
+node_modules/
+dist/
+bun.lock
+*.log
+.env
+mem0.local.json
